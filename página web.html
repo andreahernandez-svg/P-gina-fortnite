@@ -1,0 +1,329 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Fortnite - Battle Royale</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #100d27;
+    color: white;
+}
+
+/* MENÚ */
+nav {
+    background: #21104a;
+    padding: 18px;
+    text-align: center;
+    position: sticky;
+    top: 0;
+    z-index: 10;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 15px;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: #00e5ff;
+}
+
+/* ENCABEZADO */
+header {
+    background-image: url("imagenfte1.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    text-align: center;
+    padding: 25px 20px;
+}
+
+header h1 {
+    font-size: 34px;
+    text-shadow: 3px 3px #160c35;
+}
+
+header p {
+    font-size: 19px;
+    margin-top: 12px;
+}
+
+/* SECCIONES */
+section {
+    padding: 45px 20px;
+    text-align: center;
+}
+
+h2 {
+    color: #00d9ff;
+    margin-bottom: 25px;
+    font-size: 30px;
+}
+
+/* GALERÍA */
+.galeria {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 18px;
+}
+
+.galeria img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+    border-radius: 12px;
+    border: 3px solid #7336c9;
+    transition: 0.3s;
+}
+
+.galeria img:hover {
+    transform: scale(1.05);
+    border-color: #00e5ff;
+}
+
+/* TABLA */
+table {
+    width: 90%;
+    margin: auto;
+    border-collapse: collapse;
+    background: #211747;
+}
+
+th, td {
+    border: 1px solid #7950c9;
+    padding: 13px;
+}
+
+th {
+    background: #5424a0;
+    color: white;
+}
+
+/* VIDEO */
+iframe {
+    width: 90%;
+    max-width: 650px;
+    height: 350px;
+    border-radius: 15px;
+    border: 3px solid #793dce;
+}
+
+/* BOTONES */
+button {
+    background: #762be0;
+    color: white;
+    border: none;
+    padding: 13px 22px;
+    margin: 10px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 15px;
+}
+
+button:hover {
+    background: #009ee0;
+}
+
+#informacion {
+    margin-top: 15px;
+    color: #00e5ff;
+    font-size: 18px;
+}
+
+footer {
+    background: #21104a;
+    padding: 22px;
+    text-align: center;
+    margin-top: 25px;
+}
+
+/* TEMA CLARO */
+.claro {
+    background: #e5e5ff;
+    color: #17102c;
+}
+
+.claro nav, .claro footer {
+    background: #5633a0;
+}
+
+.claro table {
+    background: #d7d0f5;
+    color: #17102c;
+}
+
+@media(max-width: 600px) {
+    header h1 {
+        font-size: 38px;
+    }
+
+    nav a {
+        display: inline-block;
+        margin: 7px;
+        font-size: 13px;
+    }
+
+    iframe {
+        height: 220px;
+    }
+}
+ .btn-inicio {
+    background: #762be0;
+    color: white;
+    padding: 12px 20px;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    font-size: 16px;
+    margin: 20px;
+}
+
+.btn-inicio:hover {
+    background: #00aeea;
+}
+</style>
+</head>
+
+<body>
+
+<!-- MENÚ DE NAVEGACIÓN -->
+<nav>
+    <a href="#inicio">Inicio</a>
+    <a href="#galeria">Galería</a>
+    <a href="#informacionjuego">Información</a>
+    <a href="#video">Video</a>
+</nav>
+
+<!-- IMAGEN PRINCIPAL -->
+<div class="principal">
+    <img src="imagenfte1.jpg"
+    alt="Escenario de videojuegos">
+</div>
+
+<section>
+    <h2>¿Qué es Fortnite?</h2>
+    <p>
+    Fortnite es un videojuego desarrollado por Epic Games.
+    Es conocido por su modo Battle Royale, donde los jugadores
+    compiten en una isla hasta que queda un ganador.
+    También cuenta con diferentes experiencias y modos de juego.
+    </p>
+</section>
+
+<!-- GALERÍA -->
+<section id="galeria">
+    <h2>Galería de videojuegos</h2>
+
+    <div class="galeria">
+        <img src="imagenfte2.jpg" alt="Videojuegos">
+        <img src="imagenfte3.jpg" alt="Computadora gamer">
+        <img src="imagenfte4.jpg" alt="Competencia gamer">
+        <img src="imagenfte5.jpg" alt="Mundo digital">
+        <img src="imagenfte7.jpg" alt "juegos" >
+    </div>
+</section>
+
+<!-- TABLA -->
+<section id="informacionjuego">
+    <h2>datos importantes</h2>
+
+    <table>
+        <tr>
+            <th>Característica</th>
+            <th>Información</th>
+        </tr>
+
+        <tr>
+            <td>Nombre</td>
+            <td>Fortnite</td>
+        </tr>
+
+        <tr>
+            <td>Desarrollador</td>
+            <td>Epic Games</td>
+        </tr>
+
+        <tr>
+            <td>Lanzamiento</td>
+            <td>2017</td>
+        </tr>
+
+        <tr>
+            <td>Género</td>
+            <td>Acción y supervivencia</td>
+        </tr>
+
+        <tr>
+            <td>Modos de juego</td>
+            <td>Battle Royale, Creativo y Salvar el mundo</td>
+        </tr>
+    </table>
+</section>
+
+<!-- VIDEO -->
+<section id="video">
+    <h2>Video de entretenimiento</h2>
+
+    <iframe
+    src="https://www.youtube.com/embed/otCBrZRaa2U"
+    title="Video"
+    allowfullscreen>
+    </iframe>
+</section>
+
+<!-- FUNCIONES JAVASCRIPT -->
+<section>
+    <h2>¡Interactúa con mi página!</h2>
+
+    <button onclick="saludar()">Saludar</button>
+
+    <button onclick="mostrarDato()">Dato curioso</button>
+
+    <p id="informacion"></p>
+</section>
+
+<footer>
+    <p>Creado por Andrea Hernández| Página creada para un proyecto escolar</p>
+    <p> 2026</p>
+    <button onclick="volverInicio()" class="btn-inicio">
+    ⬆ Volver al inicio
+</button>
+</footer>
+
+<script>
+
+// FUNCIÓN 1: MOSTRAR SALUDO
+function saludar() {
+    document.getElementById("informacion").innerHTML =
+    "¡Bienvenido al mundo de Fortnite! ";
+}
+
+// FUNCIÓN 3: MOSTRAR DATO
+function mostrarDato() {
+    document.getElementById("informacion").innerHTML =
+    "El modo Battle Royale de Fortnite no estaba planeado originalmente como la atracción principal del juego";
+}
+  // FUNCIÓN 4: volver al inicio
+  function volverInicio() {
+    window.scrollTo({
+        top: 0,
+        behavior: "smooth"
+    });
+}
+
+</script>
+
+</body>
+</html>
